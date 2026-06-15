@@ -1,0 +1,5 @@
+1.0.1: First version of NewsExtension
+1.0.2: Add countries belongs-to-many relation (reverted).
+1.0.3:
+    - Replace countries with a casestudies belongs-to-many relation.
+    - create_article_casestudy_pivot_table.php
